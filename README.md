@@ -110,7 +110,7 @@ com.booklog
 
 ```bash
 # 1. 저장소 클론
-git clone https://github.com/QDCore/booklog.git
+git clone https://github.com/DevSungGyunMoon/booklog.git
 cd booklog
 
 # 2. 실행 (Windows: gradlew.bat)
